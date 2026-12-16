@@ -57,7 +57,7 @@ npx skills add Melvynx/kit-design-ia -g -a claude-code -a codex -s '*' -y
 
 Ce kit, c'est le cœur de ma méthode. Dans **AI Design PRO**, tu as les 12 skills (dont `/design-pro`, qui fait tout le process pour toi), 26 styles prêts à l'emploi et 15 leçons vidéo où je construis une vraie page de vente avec Claude.
 
-Regarde la vidéo de présentation : [codelynx.dev/design/vsl/watch](https://codelynx.dev/design/vsl/watch).
+Tout est expliqué ici : [codelynx.dev/design/vsl/watch](https://codelynx.dev/design/vsl/watch?utm_source=github&utm_campaign=design-kit-readme).
 
 ## Sécurité
 

@@ -17,7 +17,7 @@ Talk to the user in their language, short, no jargon: say "les couleurs", "la po
 ## 2. Find where to save
 
 The brain folder, first match wins:
-1. The path in the `## Brain` section of `~/.agents/AGENTS.md` (the line "My brain is `<path>`").
+1. The path in the `## Brain` section of `~/.agents/AGENTS.md` or `~/.claude/CLAUDE.md` (the line "My brain is `<path>`").
 2. `~/brain` if it exists.
 3. Otherwise ask once where their brain is. No answer or no brain: use `inspiration/` in the current project.
 
